@@ -4,7 +4,7 @@ Aplikasi kuis frontend untuk membantu siswa mengenali preferensi belajar Visual,
 
 ## Menjalankan aplikasi
 
-Prasyarat: Node.js 18 atau lebih baru dan npm.
+Prasyarat: Node.js 20.19 atau lebih baru (atau 22.12+) dan npm.
 
 ```sh
 npm install
